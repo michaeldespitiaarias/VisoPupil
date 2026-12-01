@@ -1,0 +1,25 @@
+video,coverage_original,coverage_clahe,delta_pts,chosen,reason,filter_version
+L01_photomotor_uv,99.24,,,original,original only,coverage-2026-10-02
+L01_photomotor_green,98.53,,,original,original only,coverage-2026-10-02
+L01_photomotor_white,99.36,,,original,original only,coverage-2026-10-02
+L02_photomotor_uv,98.93,,,original,original only,coverage-2026-10-02
+L02_photomotor_green,98.49,,,original,original only,coverage-2026-10-02
+L02_photomotor_white,98.62,,,original,original only,coverage-2026-10-02
+L03_photomotor_uv,98.81,,,original,original only,coverage-2026-10-02
+L03_photomotor_green,93.38,,,original,original only,coverage-2026-10-02
+L03_photomotor_white,98.82,,,original,original only,coverage-2026-10-02
+L04_photomotor_uv,99.33,,,original,original only,coverage-2026-10-02
+L04_photomotor_green,98.96,,,original,original only,coverage-2026-10-02
+L04_photomotor_white,98.43,,,original,original only,coverage-2026-10-02
+L05_photomotor_uv,98.84,,,original,original only,coverage-2026-10-02
+L05_photomotor_green,98.52,,,original,original only,coverage-2026-10-02
+L05_photomotor_white,98.48,,,original,original only,coverage-2026-10-02
+L06_photomotor_uv,72.17,98.9,26.73,clahe,+26.7 pts,coverage-2026-10-02
+L06_photomotor_green,99.03,,,original,original only,coverage-2026-10-02
+L06_photomotor_white,99.04,,,original,original only,coverage-2026-10-02
+L07_photomotor_uv,99.0,,,original,original only,coverage-2026-10-02
+L07_photomotor_green,98.93,,,original,original only,coverage-2026-10-02
+L07_photomotor_white,98.84,,,original,original only,coverage-2026-10-02
+L08_photomotor_uv,99.07,,,original,original only,coverage-2026-10-02
+L08_photomotor_green,99.21,,,original,original only,coverage-2026-10-02
+L08_photomotor_white,99.15,,,original,original only,coverage-2026-10-02

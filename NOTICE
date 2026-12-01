@@ -1,0 +1,20 @@
+VisoPupil
+Copyright (c) 2026 Michael D. Espitia Arias
+
+VisoPupil reads the per-frame output of MEYE, which segments the pupil
+before VisoPupil analyses it. VisoPupil contains no MEYE code and no MEYE
+model weights: it reads CSV files written by MEYE. VisoPupil is
+distributed under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
+MEYE is distributed under the GNU General Public License v3.0, which
+continues to apply to MEYE code or weights obtained from its authors.
+
+MEYE
+Copyright (c) Raffaele Mazziotti, Fabio Carrara and the MEYE authors.
+https://github.com/fabiocarrara/meye
+
+Publications based on VisoPupil also cite MEYE:
+
+  Mazziotti R, Carrara F, Viglione A, Lupori L, Lo Verde L, Benedetto A,
+  Ricci G, Sagona G, Amato G, Pizzorusso T. MEYE: Web App for
+  Translational and Real-Time Pupillometry. eNeuro. 2021;8(5):
+  ENEURO.0122-21.2021. doi:10.1523/ENEURO.0122-21.2021

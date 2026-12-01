@@ -1,0 +1,13 @@
+video,file,fps,width,height,n_frames_container,n_frames_raw,duration_s,batch,version,coverage_pct,first_onset_s,meye_provenance
+P01_control_photomotor_white,P01_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.93,302.565,synthetic
+P01_popper_photomotor_white,P01_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,99.07,301.65,synthetic
+P02_control_photomotor_white,P02_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.71,300.145,synthetic
+P02_popper_photomotor_white,P02_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,99.12,298.188,synthetic
+P03_control_photomotor_white,P03_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.81,299.885,synthetic
+P03_popper_photomotor_white,P03_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.86,297.071,synthetic
+P04_control_photomotor_white,P04_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.96,302.058,synthetic
+P04_popper_photomotor_white,P04_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,99.05,299.363,synthetic
+P05_control_photomotor_white,P05_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.68,298.437,synthetic
+P05_popper_photomotor_white,P05_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.96,302.713,synthetic
+P06_control_photomotor_white,P06_control_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.68,300.106,synthetic
+P06_popper_photomotor_white,P06_popper_photomotor_white.mp4,25.0,720,576,21125,21125,845.0,720x576@25fps,original,98.89,299.364,synthetic

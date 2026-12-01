@@ -1,0 +1,39 @@
+{
+  "Demo Pilot": {
+    "app": "synthetic demo (samples/_fabricate_samples.py)",
+    "protocol": {
+      "name": "pilot-plr",
+      "label": "Pilot PLR (Photomotor and popper)",
+      "trials": [
+        [
+          300.0,
+          360.0
+        ],
+        [
+          600.0,
+          660.0
+        ],
+        [
+          780.0,
+          840.0
+        ]
+      ],
+      "min_duration_s": 800.0
+    },
+    "coverage_filters": {
+      "version": "coverage-2026-10-02"
+    },
+    "exclusions": [
+      {
+        "video": "P04_popper_photomotor_white",
+        "trial": null,
+        "reason": "the camera lost focus during the recording"
+      },
+      {
+        "video": "P02_control_photomotor_white",
+        "trial": 2,
+        "reason": "the light failed during trial 2"
+      }
+    ]
+  }
+}

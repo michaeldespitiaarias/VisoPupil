@@ -1,0 +1,26 @@
+video,version,runtime,device,app,created,station
+L01_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L01_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L01_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L02_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L02_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L02_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L03_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L03_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L03_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L04_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L04_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L04_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L05_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L05_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L05_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L06_photomotor_uv,clahe,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L06_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L06_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L06_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L07_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L07_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L07_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L08_photomotor_uv,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L08_photomotor_green,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours
+L08_photomotor_white,original,synthetic,none,_fabricate_samples.py,2026-10-02,Demo Light Colours

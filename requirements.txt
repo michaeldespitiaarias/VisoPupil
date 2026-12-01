@@ -1,0 +1,20 @@
+# VisoPupil — Python runtime dependencies
+#
+# Tested with Python 3.10 – 3.13, with pandas 2 and 3. The upper bound
+# on plotly excludes plotly 6, which changes how the HTML reports embed
+# data. The exact tested set is
+# packaging/requirements-lock.txt. tkinter is required and ships with the
+# standard CPython installer on macOS + Windows; Linux users may need to
+# install it separately (Debian / Ubuntu: `sudo apt install python3-tk`).
+
+pandas>=2.0,<4
+numpy>=1.24
+scipy>=1.11             # steps/preprocessing/ — Savitzky-Golay kinetic filter, hippus band-pass
+statsmodels>=0.14      # stats/nway_anova.py, stats/mixed_effects.py, stats/condition_families.py — multi-factor / mixed models
+scikit-learn>=1.3      # stats/preprocessing.py — KNN imputation option
+matplotlib>=3.7        # steps/response/group_curves.py, viz/ — group-curve and plot PDFs
+seaborn>=0.13          # viz/plot_functions.py — plot_line_shaded/plot_bar_jitter styling
+pillow>=10.0
+openpyxl>=3.1          # helpers/metadata_io.py — read/write _metadata.xlsx
+xlrd>=2.0              # helpers/metadata_io.py — read legacy _metadata.xls
+plotly>=5.18,<6            # report/stats_report.py — interactive HTML figures

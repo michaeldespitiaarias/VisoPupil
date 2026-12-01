@@ -1,0 +1,36 @@
+{
+  "schema": "visopupil-protocol/1",
+  "protocol": {
+    "name": "pilot-plr",
+    "label": "Pilot PLR (Photomotor and popper)",
+    "trials": [
+      [
+        300.0,
+        360.0
+      ],
+      [
+        600.0,
+        660.0
+      ],
+      [
+        780.0,
+        840.0
+      ]
+    ],
+    "min_duration_s": 800.0
+  },
+  "source": "pilot-plr",
+  "exclusions": [
+    {
+      "video": "P04_popper_photomotor_white",
+      "trial": null,
+      "reason": "the camera lost focus during the recording"
+    },
+    {
+      "video": "P02_control_photomotor_white",
+      "trial": 2,
+      "reason": "the light failed during trial 2"
+    }
+  ],
+  "notes": "synthetic demo project"
+}

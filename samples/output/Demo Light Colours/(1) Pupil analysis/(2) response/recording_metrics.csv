@@ -1,0 +1,25 @@
+video,mouse_id,treatment,light,condition,batch,version,station,adapt_slope,adapt_r2,adapt_start_area,adapt_end_area,dark_slope_pct_per_min,dark_change_pct,hippus_amplitude_pct,Genotype,Sex
+L01_photomotor_green,L01,,green,green,720x576@25fps,original,Demo Light Colours,0.3067,0.7593,826.6,930.72,1.9661,9.8922,0.8277,WT,Female
+L01_photomotor_uv,L01,,uv,uv,720x576@25fps,original,Demo Light Colours,0.3098,0.7641,818.77,926.6,1.9846,9.9215,0.7971,WT,Female
+L01_photomotor_white,L01,,white,white,720x576@25fps,original,Demo Light Colours,0.3126,0.759,833.19,944.17,2.0031,10.0356,1.0191,WT,Female
+L02_photomotor_green,L02,,green,green,720x576@25fps,original,Demo Light Colours,0.3079,0.7613,830.67,915.57,2.0035,9.9455,1.0049,WT,Male
+L02_photomotor_uv,L02,,uv,uv,720x576@25fps,original,Demo Light Colours,0.3055,0.7596,820.57,929.4,1.9882,9.9396,0.7045,WT,Male
+L02_photomotor_white,L02,,white,white,720x576@25fps,original,Demo Light Colours,0.3054,0.7613,825.47,923.99,1.9856,9.9583,0.9951,WT,Male
+L03_photomotor_green,L03,,green,green,720x576@30fps,original,Demo Light Colours,0.354,0.7644,955.18,1092.89,1.9697,9.9078,1.0028,WT,Female
+L03_photomotor_uv,L03,,uv,uv,720x576@30fps,original,Demo Light Colours,0.357,0.7593,932.79,1066.92,1.9867,9.9326,0.8233,WT,Female
+L03_photomotor_white,L03,,white,white,720x576@30fps,original,Demo Light Colours,0.3594,0.7626,942.93,1090.59,2.0002,9.9544,1.0566,WT,Female
+L04_photomotor_green,L04,,green,green,720x576@30fps,original,Demo Light Colours,0.3337,0.7621,869.92,980.6,2.0199,9.9682,0.8785,WT,Male
+L04_photomotor_uv,L04,,uv,uv,720x576@30fps,original,Demo Light Colours,0.329,0.763,865.81,986.94,1.9902,9.95,0.7351,WT,Male
+L04_photomotor_white,L04,,white,white,720x576@30fps,original,Demo Light Colours,0.3268,0.7673,891.08,1008.45,1.9768,9.9398,0.9636,WT,Male
+L05_photomotor_green,L05,,green,green,720x576@25fps,original,Demo Light Colours,0.2943,0.7565,808.09,912.95,1.9489,9.8681,0.8145,KO,Female
+L05_photomotor_uv,L05,,uv,uv,720x576@25fps,original,Demo Light Colours,0.3014,0.7675,793.33,901.0,1.9955,9.9761,0.6821,KO,Female
+L05_photomotor_white,L05,,white,white,720x576@25fps,original,Demo Light Colours,0.2954,0.7556,794.75,905.33,1.9569,9.9448,0.8035,KO,Female
+L06_photomotor_green,L06,,green,green,720x576@25fps,original,Demo Light Colours,0.2843,0.7614,761.96,869.56,1.9895,9.9357,0.8209,KO,Male
+L06_photomotor_uv,L06,,uv,uv,720x576@25fps,clahe,Demo Light Colours,0.2838,0.7646,762.31,852.91,1.9864,9.9308,0.6689,KO,Male
+L06_photomotor_white,L06,,white,white,720x576@25fps,original,Demo Light Colours,0.2882,0.756,749.05,864.94,2.0188,9.9834,0.8177,KO,Male
+L07_photomotor_green,L07,,green,green,720x576@30fps,original,Demo Light Colours,0.3277,0.7659,895.43,996.54,1.9831,9.9664,0.8619,KO,Female
+L07_photomotor_uv,L07,,uv,uv,720x576@30fps,original,Demo Light Colours,0.3266,0.7615,897.22,1005.39,1.9771,9.8845,0.7149,KO,Female
+L07_photomotor_white,L07,,white,white,720x576@30fps,original,Demo Light Colours,0.3287,0.7623,889.97,990.31,1.9906,9.8612,0.813,KO,Female
+L08_photomotor_green,L08,,green,green,720x576@30fps,original,Demo Light Colours,0.289,0.7595,764.99,889.8,1.9617,9.8639,0.7488,KO,Male
+L08_photomotor_uv,L08,,uv,uv,720x576@30fps,original,Demo Light Colours,0.2925,0.7583,789.65,882.42,1.9868,9.9263,0.6535,KO,Male
+L08_photomotor_white,L08,,white,white,720x576@30fps,original,Demo Light Colours,0.2915,0.7644,782.76,896.42,1.9778,9.9475,0.765,KO,Male

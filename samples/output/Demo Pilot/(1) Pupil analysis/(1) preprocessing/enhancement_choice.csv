@@ -1,0 +1,13 @@
+video,coverage_original,coverage_clahe,delta_pts,chosen,reason,filter_version,station
+P01_control_photomotor_white,98.93,,,original,original only,coverage-2026-10-02,Demo Pilot
+P01_popper_photomotor_white,99.07,,,original,original only,coverage-2026-10-02,Demo Pilot
+P02_control_photomotor_white,98.71,,,original,original only,coverage-2026-10-02,Demo Pilot
+P02_popper_photomotor_white,99.12,,,original,original only,coverage-2026-10-02,Demo Pilot
+P03_control_photomotor_white,98.81,,,original,original only,coverage-2026-10-02,Demo Pilot
+P03_popper_photomotor_white,98.86,,,original,original only,coverage-2026-10-02,Demo Pilot
+P04_control_photomotor_white,98.96,,,original,original only,coverage-2026-10-02,Demo Pilot
+P04_popper_photomotor_white,99.05,,,original,original only,coverage-2026-10-02,Demo Pilot
+P05_control_photomotor_white,98.68,,,original,original only,coverage-2026-10-02,Demo Pilot
+P05_popper_photomotor_white,98.96,,,original,original only,coverage-2026-10-02,Demo Pilot
+P06_control_photomotor_white,98.68,,,original,original only,coverage-2026-10-02,Demo Pilot
+P06_popper_photomotor_white,98.89,,,original,original only,coverage-2026-10-02,Demo Pilot
